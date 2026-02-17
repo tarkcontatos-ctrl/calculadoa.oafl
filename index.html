@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetLove - Seu Pet Merece o Melhor Cuidado</title>
+    <meta name="description" content="O melhor cuidado para o seu pet em um ambiente acolhedor e seguro. Banho, tosa, veterinário e muito mais. Agende agora!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide via CDN alternative or FontAwesome) - Using Phosphor Icons for modern look -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo" onclick="navigateTo('home')">
+                <i class="ph-fill ph-paw-print"></i>
+                <span>PetLove</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" onclick="navigateTo('home')" class="active">Início</a></li>
+                    <li><a href="#about" onclick="navigateTo('about')">Sobre</a></li>
+                    <li><a href="#services" onclick="navigateTo('services')">Serviços</a></li>
+                    <li><a href="#gallery" onclick="navigateTo('gallery')">Galeria</a></li>
+                    <li><a href="#testimonials" onclick="navigateTo('testimonials')">Depoimentos</a></li>
+                    <li><a href="#contact" onclick="navigateTo('contact')" class="btn-primary">Agendar</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        
+        <!-- Home Section -->
+        <section id="home" class="view active">
+            <div class="hero">
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <span class="badge">🐾 Cuidado & Carinho</span>
+                        <h1>O Melhor Amigo do Seu Melhor Amigo</h1>
+                        <p>Proporcionamos momentos de alegria e bem-estar para o seu pet com serviços de banho, tosa e saúde em um ambiente seguro e cheio de amor.</p>
+                        <div class="hero-buttons">
+                            <a href="#contact" onclick="navigateTo('contact')" class="btn-primary">Agendar Horário</a>
+                            <a href="#services" onclick="navigateTo('services')" class="btn-secondary">Nossos Serviços</a>
+                        </div>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <strong>+2000</strong>
+                                <span>Pets Atendidos</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>4.9/5</strong>
+                                <span>Avaliação</span>
+                            </div>
+                            <div class="stat-item">
+                                <strong>100%</strong>
+                                <span>Dedicação</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-blob">
+                            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=2069&auto=format&fit=crop" alt="Cachorro feliz">
+                        </div>
+                        <div class="floating-card card-1">
+                            <i class="ph-fill ph-heart"></i>
+                            <span>Amor em cada detalhe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="view hidden">
+            <div class="container section-container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?q=80&w=2071&auto=format&fit=crop" alt="Cuidados com pet">
+                        <div class="experience-badge">
+                            <strong>10+</strong>
+                            <span>Anos de<br>Experiência</span>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <span class="subtitle">Sobre Nós</span>
+                        <h2>Uma História de Amor Pelos Animais</h2>
+                        <p>Nossa jornada começou com um simples propósito: criar um espaço onde os pets se sentissem em casa, longe de casa. No PetLove, cada animal é tratado como parte da família.</p>
+                        <p>Nossa equipe é formada por profissionais apaixonados e altamente qualificados, prontos para oferecer o melhor atendimento veterinário e estético.</p>
+                        <ul class="features-list">
+                            <li><i class="ph-fill ph-check-circle"></i> Ambiente climatizado e monitorado</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Profissionais certificados e amorosos</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Produtos hipoalergênicos de alta qualidade</li>
+                        </ul>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Osiris_Signature.png" alt="Assinatura" class="signature" style="height: 40px; opacity: 0.6;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="view hidden">
+            <div class="container section-container">
+                <div class="section-header">
+                    <span class="subtitle">Nossos Serviços</span>
+                    <h2>Tudo o que seu Pet Precisa</h2>
+                    <p>Oferecemos uma gama completa de serviços para garantir a saúde, beleza e felicidade do seu companheiro.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service Cards injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="view hidden">
+            <div class="container section-container">
+                <div class="section-header">
+                    <span class="subtitle">Galeria</span>
+                    <h2>Sorrisos e Rabinhos Abanando</h2>
+                    <p>Confira alguns dos nossos clientes felizes após passarem pelo PetLove.</p>
+                </div>
+                
+                <div class="gallery-grid">
+                    <!-- Gallery Images injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="view hidden">
+            <div class="container section-container">
+                <div class="section-header">
+                    <span class="subtitle">Depoimentos</span>
+                    <h2>O Que Dizem Sobre Nós</h2>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <!-- Testimonials injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="view hidden">
+            <div class="container section-container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <span class="subtitle">Fale Conosco</span>
+                        <h2>Vamos Agendar um Horário?</h2>
+                        <p>Estamos prontos para receber seu pet com todo carinho. Entre em contato ou venha nos visitar!</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ph-fill ph-whatsapp-logo"></i></div>
+                                <div>
+                                    <h3>WhatsApp</h3>
+                                    <p>(11) 99999-9999</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ph-fill ph-map-pin"></i></div>
+                                <div>
+                                    <h3>Endereço</h3>
+                                    <p>Av. Paulista, 1000 - São Paulo, SP</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ph-fill ph-calendar-check"></i></div>
+                                <div>
+                                    <h3>Horário</h3>
+                                    <p>Seg a Sáb: 08h às 19h</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="map-container">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.145648839089!2d-46.65495548447573!3d-23.563212867544063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%201000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001310-100!5e0!3m2!1sen!2sbr!4v1700000000000!5m2!1sen!2sbr" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h3>Envie uma Mensagem</h3>
+                        <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                            <div class="form-group">
+                                <label for="name">Nome do Tutor</label>
+                                <input type="text" id="name" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="petName">Nome do Pet</label>
+                                <input type="text" id="petName" placeholder="Nome do seu pet" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefone / WhatsApp</label>
+                                <input type="tel" id="phone" placeholder="(XX) XXXXX-XXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Mensagem</label>
+                                <textarea id="message" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary full-width">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo-footer">
+                    <i class="ph-fill ph-paw-print"></i>
+                    <span>PetLove</span>
+                </a>
+                <p>Cuidando do seu melhor amigo com amor, carinho e profissionalismo desde 2015.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-whatsapp-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home" onclick="navigateTo('home')">Início</a></li>
+                    <li><a href="#about" onclick="navigateTo('about')">Sobre</a></li>
+                    <li><a href="#services" onclick="navigateTo('services')">Serviços</a></li>
+                    <li><a href="#contact" onclick="navigateTo('contact')">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Serviços</h4>
+                <ul>
+                    <li>Banho e Tosa</li>
+                    <li>Veterinário</li>
+                    <li>Vacinação</li>
+                    <li>Hotelzinho</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Receba dicas e promoções exclusivas.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Seu e-mail">
+                    <button type="button"><i class="ph-fill ph-paper-plane-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 PetLove. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div id="chat-widget" class="chat-widget">
+        <button id="chat-toggle" class="chat-toggle" aria-label="Abrir Chat">
+            <i class="ph-fill ph-chat-circle-dots"></i>
+            <span class="notification-dot"></span>
+        </button>
+        
+        <div id="chat-window" class="chat-window hidden">
+            <div class="chat-header">
+                <div class="chat-agent">
+                    <div class="agent-avatar"><i class="ph-fill ph-user"></i></div>
+                    <div>
+                        <strong>Atendente Virtual</strong>
+                        <span>Online agora</span>
+                    </div>
+                </div>
+                <button id="chat-close" class="chat-close"><i class="ph ph-x"></i></button>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <div class="message system">
+                    <p>Olá! 👋 Como posso ajudar você e seu pet hoje?</p>
+                    <span class="time">Agora</span>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Digite sua mensagem...">
+                <button id="chat-send" aria-label="Enviar"><i class="ph-fill ph-paper-plane-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
